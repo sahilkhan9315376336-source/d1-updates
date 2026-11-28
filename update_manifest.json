@@ -1,8 +1,8 @@
 {
   "latest_version": "2.0.0",
   "latest_version_code": 200,
-  "total_catalog_models": 689,
-  "changelog": "D1 Programmer Pro v2.0.0: Panasonic MN103S BOOT+MAIN support, portable UniFlash & Python BLE, built-in auto-installer Update.",
+  "total_catalog_models": 691,
+  "changelog": "Added MEGA-SPLIT-ROOM SKLOVEISBEST (RX24T8A) and BLDC REV2.9 GODREJ SINGLE DOOR (STM32).",
   "windows_url": "https://github.com/sahilkhan9315376336-source/d1-updates/releases/latest/download/sk.d1.Setup.exe",
   "linux_url": "https://github.com/sahilkhan9315376336-source/d1-updates/releases/latest",
   "macos_url": "https://github.com/sahilkhan9315376336-source/d1-updates/releases/latest"
