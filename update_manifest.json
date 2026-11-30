@@ -1,8 +1,8 @@
 {
-  "latest_version": "2.0.1",
-  "latest_version_code": 201,
+  "latest_version": "2.0.2",
+  "latest_version_code": 202,
   "total_catalog_models": 693,
-  "changelog": "Added VOLTAS MIV50ED-3S-20 (STM8S005K6) & BLUESTAR MIV35AB-C19 (STM8S005K6 + 24C16), STM8 SWIM + auto-ROP unlock, Renesas RX62T UART, TMS320F28035 CLA & 28034 offline fallback.",
+  "changelog": "",
   "windows_url": "https://github.com/sahilkhan9315376336-source/d1-updates/releases/latest/download/sk.d1.Setup.exe",
   "linux_url": "https://github.com/sahilkhan9315376336-source/d1-updates/releases/latest",
   "macos_url": "https://github.com/sahilkhan9315376336-source/d1-updates/releases/latest"
